@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rethinking an Economic Development CRM Experience</title>
+<meta name="description" content="A confidentiality-safe case study inspired by public-sector CRM modernization work.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Top nav -->
+<div class="wrap">
+  <div class="nav">
+    <img class="nav__logo" src="assets/logo-heart.svg" alt="">
+    <nav class="nav__links">
+      <a class="nav__link" href="#">Home</a>
+      <a class="nav__link" href="#">About</a>
+    </nav>
+  </div>
+</div>
+
+<!-- Hero -->
+<header class="wrap hero">
+  <div>
+    <div class="hero__tags">
+      <span class="pill-ink">Enterprise CRM</span>
+      <span class="pill-ink">Public Sector</span>
+      <span class="pill-ink">Service Design</span>
+    </div>
+
+    <h1 class="hero__title">Rethinking an Economic Development CRM Experience</h1>
+
+    <div class="hero__rule"></div>
+
+    <p class="hero__subtitle">A confidentiality-safe case study inspired by public-sector CRM modernization work</p>
+
+    <div class="hero__body">
+      <p>This case study is based on my experience with a confidential public-sector CRM modernization project. To protect the original work, all names, screenshots, workflows, data, and examples have been removed, changed, or recreated.</p>
+      <p>Any screens, maps, or diagrams shown are for portfolio purposes only. They do not show the actual system, internal data, or government interface. This case study focuses on my UX and business analysis thinking, not the confidential details of the project.</p>
+    </div>
+  </div>
+
+  <!-- Abstract data-trust visual -->
+  <div class="hero-visual">
+    <svg class="hero-visual__lines" width="100%" height="100%" viewBox="0 0 400 460" preserveAspectRatio="none">
+      <line x1="200" y1="210" x2="90" y2="70" stroke="#E7E3DC" stroke-width="1.5"></line>
+      <line x1="200" y1="210" x2="320" y2="60" stroke="#E7E3DC" stroke-width="1.5"></line>
+      <line x1="200" y1="210" x2="80" y2="340" stroke="#E7E3DC" stroke-width="1.5"></line>
+      <line x1="200" y1="210" x2="310" y2="370" stroke="#E7E3DC" stroke-width="1.5"></line>
+      <line x1="200" y1="210" x2="210" y2="430" stroke="#E7E3DC" stroke-width="1.5"></line>
+    </svg>
+
+    <div class="hv-card hv-center">
+      <div class="hv-center__head">
+        <span class="hv-center__label">Stakeholder</span>
+        <span class="check">&check;</span>
+      </div>
+      <div class="hv-center__bar" style="width:78%;"></div>
+      <div class="hv-center__bar" style="width:55%;"></div>
+      <div class="hv-center__caption">Verified record</div>
+    </div>
+
+    <div class="hv-card hv-satellite hv-org">
+      <div class="hv-satellite__label">Organization</div>
+      <div class="skel" style="width:70%;"></div>
+      <div class="skel" style="width:45%;"></div>
+    </div>
+
+    <div class="hv-card hv-satellite hv-contact">
+      <div class="hv-satellite__label">Contact</div>
+      <div class="skel" style="width:60%;"></div>
+      <div class="skel" style="width:40%;"></div>
+    </div>
+
+    <div class="hv-card hv-satellite hv-activity">
+      <div class="hv-satellite__label">Activity log</div>
+      <div class="skel" style="width:65%;"></div>
+      <div class="skel" style="width:48%;"></div>
+    </div>
+
+    <div class="hv-card hv-satellite hv-report">
+      <div class="hv-satellite__label">Report</div>
+      <div class="skel" style="width:72%;"></div>
+      <div class="skel" style="width:50%;"></div>
+    </div>
+
+    <div class="hv-card hv-satellite hv-person">
+      <div class="hv-person__avatar"></div>
+      <div class="hv-satellite__label">Person</div>
+    </div>
+  </div>
+</header>
+
+<!-- SECTION A: Project overview -->
+<section class="section">
+  <div class="wrap two-col" style="padding-top:80px; padding-bottom:96px;">
+    <div>
+      <div class="eyebrow">Project overview</div>
+      <h2 class="section-heading">A shared source of stakeholder information — with gaps in confidence</h2>
+      <p class="body-copy" style="max-width:540px;">
+        The CRM was intended to become a shared source of stakeholder and client information across multiple teams. It needed to support day-to-day relationship management, activity tracking, reporting, and decision-making. During implementation and validation, several experience gaps became visible: incomplete or duplicated records, hard-to-find historical information, and reporting confidence that depended heavily on data quality.
+      </p>
+    </div>
+
+    <div class="card snapshot-card">
+      <div class="eyebrow" style="margin-bottom:18px;">Project snapshot</div>
+      <div class="snapshot-row">
+        <span class="snapshot-row__label">Project type</span>
+        <span class="snapshot-row__value">Enterprise CRM</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-row__label">Sector</span>
+        <span class="snapshot-row__value">Government / Public Sector</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-row__label">Platform</span>
+        <span class="snapshot-row__value">Microsoft Dynamics 365 CRM</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-row__label">Focus area</span>
+        <span class="snapshot-row__value">Stakeholder information trust</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-row__label">My role</span>
+        <span class="snapshot-row__value">UX Design + Business Analysis support</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-row__label">Methods</span>
+        <span class="snapshot-row__value">Product discovery, stakeholder synthesis, requirements mapping, journey mapping, UI concept design, workflow validation, adoption support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION B: My role -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:112px;">
+    <div style="max-width:640px; margin-bottom:44px;">
+      <div class="eyebrow">My role</div>
+      <h2 class="section-heading" style="margin:0;">I worked at the intersection of business analysis, UX thinking, testing, documentation, and adoption support.</h2>
+    </div>
+
+    <div class="role-grid">
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Synthesized stakeholder feedback into experience themes</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Reviewed workflow, reporting, ownership, and data quality gaps</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Supported UAT and documented findings</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Translated user and business needs into requirements and recommendations</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Created task-based user guidance</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Coordinated findings with developers and project stakeholders</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Reframed CRM issues into UX and service design opportunities</span></div>
+      <div class="role-item"><span class="dot dot--clay"></span><span class="role-item__text">Created sanitized concept artifacts to demonstrate possible improvements</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: The problem -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:96px;">
+    <div class="eyebrow">The problem</div>
+    <p class="body-copy" style="margin-bottom:40px; max-width:720px;">
+      The CRM was intended to be a trusted source of stakeholder information, but users experienced friction when records were duplicated, incomplete, outdated, or difficult to interpret. Managers wanted dashboards and reports, but reliable reporting depended on clean data, consistent definitions, clear ownership, and shared data entry practices. The problem was not simply that the CRM needed more features — users needed more confidence in the information experience.
+    </p>
+
+    <div class="card problem-statement">
+      <div class="problem-statement__label">Problem statement</div>
+      <p class="problem-statement__text">CRM users needed a clearer way to create, maintain, find, and trust stakeholder information so that teams could rely on the system for daily work and reporting.</p>
+    </div>
+
+    <div class="hmw-grid">
+      <div class="hmw-card">
+        <div class="hmw-card__label">How might we</div>
+        <p class="hmw-card__text">How might we help users know a record is complete and trustworthy at a glance?</p>
+      </div>
+      <div class="hmw-card">
+        <div class="hmw-card__label">How might we</div>
+        <p class="hmw-card__text">How might we reduce duplicate stakeholder records before they're created?</p>
+      </div>
+      <div class="hmw-card">
+        <div class="hmw-card__label">How might we</div>
+        <p class="hmw-card__text">How might we make it easier to find related stakeholder history?</p>
+      </div>
+      <div class="hmw-card">
+        <div class="hmw-card__label">How might we</div>
+        <p class="hmw-card__text">How might we help data entry choices connect clearly to reporting outcomes?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Our goal -->
+<section class="section">
+  <div class="wrap two-col" style="padding-top:80px;">
+    <div>
+      <div class="eyebrow">Our goal</div>
+      <h2 class="goal-heading">Create a clearer and more trustworthy CRM experience that helps users confidently maintain stakeholder information and helps managers rely on CRM reporting.</h2>
+      <div class="approach-label">Approach</div>
+      <p class="approach-text">Guide users when creating and updating records, reduce duplicate uncertainty, make record quality and ownership visible, improve access to stakeholder history, clarify how data entry affects dashboards, and support users with task-based guidance.</p>
+    </div>
+
+    <div class="card snapshot-card success-card">
+      <div class="eyebrow" style="margin-bottom:18px;">Success measures</div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Fewer duplicate stakeholder records created</span></div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Higher completeness scores on active records</span></div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Faster time to find related stakeholder history</span></div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Increased manager confidence in CRM reports</span></div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Reduced support tickets related to data entry confusion</span></div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Clearer ownership on shared or unassigned records</span></div>
+      <div class="success-row"><span class="check">&check;</span><span class="success-row__text">Higher adoption of task-based guidance materials</span></div>
+    </div>
+  </div>
+
+  <div class="wrap process">
+    <div class="eyebrow" style="grid-column:1/-1; margin-bottom:0;">Process</div>
+  </div>
+  <div class="wrap" style="padding-top:0; padding-bottom:112px;">
+    <div class="process" style="padding-top:0;">
+      <div class="process__line"></div>
+      <div class="process-step">
+        <span class="process-step__dot"></span>
+        <div class="process-step__name">Discover</div>
+        <p class="process-step__detail">Mapped the stakeholder ecosystem and identified where trust broke down.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-step__dot"></span>
+        <div class="process-step__name">Define</div>
+        <p class="process-step__detail">Synthesized findings into a clear problem statement and design goals.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-step__dot"></span>
+        <div class="process-step__name">Design</div>
+        <p class="process-step__detail">Explored concept screens addressing record quality, history, and reporting clarity.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-step__dot"></span>
+        <div class="process-step__name">Deliver</div>
+        <p class="process-step__detail">Validated workflows, supported UAT, and produced adoption guidance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Discovery -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:96px;">
+    <div class="eyebrow">Discovery</div>
+    <p class="body-copy" style="margin-bottom:20px; max-width:720px;">
+      I started by looking at the CRM as more than a database or system interface. It was part of a larger service ecosystem involving daily users, coordinators, managers, reporting stakeholders, support roles, technical teams, and governance.
+    </p>
+    <p class="question">The core discovery question was: <em>Where does trust break down in the CRM experience?</em></p>
+
+    <!-- Artifact 1 -->
+    <div class="artifact-label">Artifact 1</div>
+    <h3 class="artifact-title">Stakeholder map with pain points</h3>
+
+    <div class="card table-card stakeholder-table">
+      <div class="table-head">
+        <div>Layer</div>
+        <div>Needs</div>
+        <div>Friction</div>
+        <div>Opportunity</div>
+      </div>
+      <div class="table-row">
+        <div class="row-layer">
+          <span class="row-avatar">DU</span>
+          <div><div class="row-layer__name">Daily users</div><div class="row-layer__roles">Relationship officers, coordinators</div></div>
+        </div>
+        <div>Fast, confident data entry</div>
+        <div>Unsure if a record already exists</div>
+        <div>Surface likely duplicates while typing</div>
+      </div>
+      <div class="table-row">
+        <div class="row-layer">
+          <span class="row-avatar">MG</span>
+          <div><div class="row-layer__name">Managers</div><div class="row-layer__roles">Program &amp; regional managers</div></div>
+        </div>
+        <div>Reliable reporting and oversight</div>
+        <div>Distrust dashboards built on messy data</div>
+        <div>Show data quality alongside reports</div>
+      </div>
+      <div class="table-row">
+        <div class="row-layer">
+          <span class="row-avatar">SP</span>
+          <div><div class="row-layer__name">Support roles</div><div class="row-layer__roles">CRM admins, help desk</div></div>
+        </div>
+        <div>Fewer repetitive data questions</div>
+        <div>Handle high volume of entry-related tickets</div>
+        <div>Give users self-serve, task-based guidance</div>
+      </div>
+      <div class="table-row">
+        <div class="row-layer">
+          <span class="row-avatar">GV</span>
+          <div><div class="row-layer__name">Governance</div><div class="row-layer__roles">IT &amp; data governance leads</div></div>
+        </div>
+        <div>Consistent standards across teams</div>
+        <div>No shared definition of a 'complete' record</div>
+        <div>Make ownership and completeness visible</div>
+      </div>
+    </div>
+    <p class="caption-italic">
+      This map helped me understand that CRM trust was not created by one feature or one user group — it depended on how daily users entered data, how coordinators maintained records, how managers interpreted reports, and how support teams helped users adopt consistent practices.
+    </p>
+
+    <!-- Artifact 2 -->
+    <div class="artifact-label" style="margin-top:64px;">Artifact 2</div>
+    <h3 class="artifact-title">User archetypes</h3>
+
+    <div class="grid-3">
+      <div class="card archetype-card">
+        <h4 class="archetype-card__name">Priya</h4>
+        <div class="archetype-card__role">Relationship officer</div>
+        <div class="archetype-fields">
+          <div><div class="archetype-field__label archetype-field__label--goal">Goal</div><div class="archetype-field__value">Log interactions quickly without breaking her workflow</div></div>
+          <div><div class="archetype-field__label archetype-field__label--pain">Pain</div><div class="archetype-field__value">Can't tell if a stakeholder is already in the system</div></div>
+          <div><div class="archetype-field__label archetype-field__label--need">Need</div><div class="archetype-field__value">A fast, confident way to create or find a record</div></div>
+        </div>
+      </div>
+      <div class="card archetype-card">
+        <h4 class="archetype-card__name">Marcus</h4>
+        <div class="archetype-card__role">Program manager</div>
+        <div class="archetype-fields">
+          <div><div class="archetype-field__label archetype-field__label--goal">Goal</div><div class="archetype-field__value">Trust CRM reports enough to use them in decisions</div></div>
+          <div><div class="archetype-field__label archetype-field__label--pain">Pain</div><div class="archetype-field__value">Reports look inconsistent across regions</div></div>
+          <div><div class="archetype-field__label archetype-field__label--need">Need</div><div class="archetype-field__value">Visibility into how complete and current the underlying data is</div></div>
+        </div>
+      </div>
+      <div class="card archetype-card">
+        <h4 class="archetype-card__name">Danielle</h4>
+        <div class="archetype-card__role">CRM administrator</div>
+        <div class="archetype-fields">
+          <div><div class="archetype-field__label archetype-field__label--goal">Goal</div><div class="archetype-field__value">Keep the system clean without policing every user</div></div>
+          <div><div class="archetype-field__label archetype-field__label--pain">Pain</div><div class="archetype-field__value">Spends hours resolving duplicate and orphaned records</div></div>
+          <div><div class="archetype-field__label archetype-field__label--need">Need</div><div class="archetype-field__value">Built-in prompts that prevent bad data at the point of entry</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Artifact 3 -->
+    <div class="artifact-label" style="margin-top:64px;">Artifact 3</div>
+    <h3 class="artifact-title">Key insights</h3>
+
+    <div class="grid-2">
+      <div class="card insight-card">
+        <h4 class="insight-card__title">Trust is earned at data entry, not at the dashboard</h4>
+        <p class="insight-card__detail">By the time a report looked wrong, the real problem had already happened weeks earlier during entry.</p>
+      </div>
+      <div class="card insight-card">
+        <h4 class="insight-card__title">Users avoid the system when they're unsure</h4>
+        <p class="insight-card__detail">When users doubted a record's accuracy, they defaulted to email and spreadsheets instead of the CRM.</p>
+      </div>
+      <div class="card insight-card">
+        <h4 class="insight-card__title">Ownership was informal and inconsistent</h4>
+        <p class="insight-card__detail">Nobody was clearly responsible for keeping shared records current, so upkeep quietly fell through the cracks.</p>
+      </div>
+      <div class="card insight-card">
+        <h4 class="insight-card__title">Reporting logic was invisible to the people entering data</h4>
+        <p class="insight-card__detail">Users didn't know which fields fed which reports, so small entry habits had outsized downstream effects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Ideation -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:96px;">
+    <div class="eyebrow">Ideation</div>
+    <p class="body-copy" style="margin-bottom:56px; max-width:720px;">
+      After discovery, I synthesized the findings into experience gaps and design opportunities. My business analysis background helped me connect user pain points with data quality, reporting needs, business rules, and system behavior. Instead of stopping at a gap analysis, I reframed each gap as a UX opportunity.
+    </p>
+
+    <!-- Artifact 4 -->
+    <div class="artifact-label">Artifact 4</div>
+    <h3 class="artifact-title">Experience gaps &amp; design opportunities</h3>
+
+    <div class="grid-3" style="margin-bottom:64px;">
+      <div class="card gap-card">
+        <div class="gap-card__title">No duplicate warning at entry</div>
+        <div class="gap-card__body">
+          <div><div class="gap-card__label gap-card__label--friction">Friction</div><div class="gap-card__value">Users create near-duplicate stakeholder records unknowingly</div></div>
+          <div><div class="gap-card__label gap-card__label--opportunity">Opportunity</div><div class="gap-card__value">Real-time duplicate detection while typing a new record</div></div>
+        </div>
+      </div>
+      <div class="card gap-card">
+        <div class="gap-card__title">No visible record quality signal</div>
+        <div class="gap-card__body">
+          <div><div class="gap-card__label gap-card__label--friction">Friction</div><div class="gap-card__value">Users can't tell if a record is trustworthy or stale</div></div>
+          <div><div class="gap-card__label gap-card__label--opportunity">Opportunity</div><div class="gap-card__value">A completeness indicator on every record</div></div>
+        </div>
+      </div>
+      <div class="card gap-card">
+        <div class="gap-card__title">Unclear record ownership</div>
+        <div class="gap-card__body">
+          <div><div class="gap-card__label gap-card__label--friction">Friction</div><div class="gap-card__value">Shared records go unmaintained</div></div>
+          <div><div class="gap-card__label gap-card__label--opportunity">Opportunity</div><div class="gap-card__value">Explicit owner and last-updated fields</div></div>
+        </div>
+      </div>
+      <div class="card gap-card">
+        <div class="gap-card__title">Hard to find related history</div>
+        <div class="gap-card__body">
+          <div><div class="gap-card__label gap-card__label--friction">Friction</div><div class="gap-card__value">Users re-ask questions already answered elsewhere in the system</div></div>
+          <div><div class="gap-card__label gap-card__label--opportunity">Opportunity</div><div class="gap-card__value">A consolidated history view per stakeholder</div></div>
+        </div>
+      </div>
+      <div class="card gap-card">
+        <div class="gap-card__title">Reporting logic disconnected from entry</div>
+        <div class="gap-card__body">
+          <div><div class="gap-card__label gap-card__label--friction">Friction</div><div class="gap-card__value">Users don't see how their inputs affect dashboards</div></div>
+          <div><div class="gap-card__label gap-card__label--opportunity">Opportunity</div><div class="gap-card__value">Show which fields map to which reports during entry</div></div>
+        </div>
+      </div>
+      <div class="card gap-card">
+        <div class="gap-card__title">Little onboarding support</div>
+        <div class="gap-card__body">
+          <div><div class="gap-card__label gap-card__label--friction">Friction</div><div class="gap-card__value">New users learn correct habits by trial and error</div></div>
+          <div><div class="gap-card__label gap-card__label--opportunity">Opportunity</div><div class="gap-card__value">Task-based guidance embedded in the workflow</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Artifact 5 -->
+    <div class="artifact-label">Artifact 5</div>
+    <h3 class="artifact-title">Requirements-to-design opportunity map</h3>
+
+    <div class="card table-card reqmap-table" style="margin-bottom:64px;">
+      <div class="table-head">
+        <div>Stakeholder need</div>
+        <div></div>
+        <div>Requirement direction</div>
+        <div></div>
+        <div>UX opportunity</div>
+      </div>
+      <div class="table-row">
+        <div class="reqmap-need">Avoid creating duplicate stakeholders</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-requirement">Detect and surface likely duplicates in real time</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-opportunity">Inline duplicate suggestions during entry</div>
+      </div>
+      <div class="table-row">
+        <div class="reqmap-need">Know if a record can be trusted</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-requirement">Define and track record completeness</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-opportunity">Visible completeness score on every record</div>
+      </div>
+      <div class="table-row">
+        <div class="reqmap-need">Understand who maintains a record</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-requirement">Assign explicit ownership to shared records</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-opportunity">Owner and last-updated shown on every view</div>
+      </div>
+      <div class="table-row">
+        <div class="reqmap-need">Find related stakeholder history quickly</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-requirement">Consolidate related records and activity</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-opportunity">A single history tab per stakeholder</div>
+      </div>
+      <div class="table-row">
+        <div class="reqmap-need">Understand reporting impact of entry choices</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-requirement">Map key fields to downstream reports</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-opportunity">Reporting-impact labels shown on edit forms</div>
+      </div>
+      <div class="table-row">
+        <div class="reqmap-need">Learn correct habits without extra training</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-requirement">Provide in-context task guidance</div>
+        <div class="arrow">&rarr;</div>
+        <div class="reqmap-opportunity">Task-based quick guides linked from key screens</div>
+      </div>
+    </div>
+
+    <!-- Artifact 6 -->
+    <div class="artifact-label">Artifact 6</div>
+    <h3 class="artifact-title">User stories</h3>
+
+    <div class="stories-list">
+      <div class="card story-card">
+        <span class="story-card__role">Relationship officer</span>
+        <span class="story-card__text">As a relationship officer, I want to see likely duplicates before I save a new record, so I don't create redundant data.</span>
+      </div>
+      <div class="card story-card">
+        <span class="story-card__role">Program manager</span>
+        <span class="story-card__text">As a program manager, I want to see how complete the data behind a report is, so I can trust it in decisions.</span>
+      </div>
+      <div class="card story-card">
+        <span class="story-card__role">CRM administrator</span>
+        <span class="story-card__text">As a CRM administrator, I want every shared record to have a clear owner, so upkeep doesn't fall through the cracks.</span>
+      </div>
+      <div class="card story-card">
+        <span class="story-card__role">Relationship officer</span>
+        <span class="story-card__text">As a relationship officer, I want a single view of a stakeholder's history, so I don't have to search multiple places.</span>
+      </div>
+      <div class="card story-card">
+        <span class="story-card__role">New user</span>
+        <span class="story-card__text">As a new user, I want task-based guidance built into the workflow, so I can learn correct habits without formal training.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Design -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:96px;">
+    <div class="eyebrow">Design</div>
+    <p class="body-copy" style="margin-bottom:20px; max-width:720px;">
+      Because I could not show actual CRM screens, I recreated concept designs based on sanitized findings. The design exploration focused on four ideas: help users start from their task not the system module, make record quality visible, make stakeholder history easier to find, make reporting logic clearer during data entry.
+    </p>
+    <p class="design-note">The following screens are recreated concept designs for portfolio purposes. They do not represent the actual production CRM.</p>
+
+    <!-- Artifact 7 -->
+    <div class="artifact-label">Artifact 7</div>
+    <h3 class="artifact-title">Journey map</h3>
+
+    <div class="grid-6">
+      <div class="card journey-card">
+        <div class="journey-card__stage">Discover</div>
+        <div><div class="journey-card__label journey-card__label--goal">Goal</div><div class="journey-card__value">Find or confirm a stakeholder exists</div></div>
+        <div><div class="journey-card__label journey-card__label--friction">Friction</div><div class="journey-card__value">No easy way to check for existing records</div></div>
+        <div><div class="journey-card__label journey-card__label--opportunity">Opportunity</div><div class="journey-card__value">Smart search with duplicate hints</div></div>
+      </div>
+      <div class="card journey-card">
+        <div class="journey-card__stage">Create</div>
+        <div><div class="journey-card__label journey-card__label--goal">Goal</div><div class="journey-card__value">Add a new stakeholder record</div></div>
+        <div><div class="journey-card__label journey-card__label--friction">Friction</div><div class="journey-card__value">Unsure which fields matter</div></div>
+        <div><div class="journey-card__label journey-card__label--opportunity">Opportunity</div><div class="journey-card__value">Guided form highlighting required fields</div></div>
+      </div>
+      <div class="card journey-card">
+        <div class="journey-card__stage">Maintain</div>
+        <div><div class="journey-card__label journey-card__label--goal">Goal</div><div class="journey-card__value">Keep the record current</div></div>
+        <div><div class="journey-card__label journey-card__label--friction">Friction</div><div class="journey-card__value">No reminder when data goes stale</div></div>
+        <div><div class="journey-card__label journey-card__label--opportunity">Opportunity</div><div class="journey-card__value">Completeness and staleness indicators</div></div>
+      </div>
+      <div class="card journey-card">
+        <div class="journey-card__stage">Reference</div>
+        <div><div class="journey-card__label journey-card__label--goal">Goal</div><div class="journey-card__value">Recall stakeholder history</div></div>
+        <div><div class="journey-card__label journey-card__label--friction">Friction</div><div class="journey-card__value">History scattered across views</div></div>
+        <div><div class="journey-card__label journey-card__label--opportunity">Opportunity</div><div class="journey-card__value">Consolidated history tab</div></div>
+      </div>
+      <div class="card journey-card">
+        <div class="journey-card__stage">Report</div>
+        <div><div class="journey-card__label journey-card__label--goal">Goal</div><div class="journey-card__value">Roll data up into dashboards</div></div>
+        <div><div class="journey-card__label journey-card__label--friction">Friction</div><div class="journey-card__value">Distrust in underlying data quality</div></div>
+        <div><div class="journey-card__label journey-card__label--opportunity">Opportunity</div><div class="journey-card__value">Quality signals surfaced in reports</div></div>
+      </div>
+      <div class="card journey-card">
+        <div class="journey-card__stage">Improve</div>
+        <div><div class="journey-card__label journey-card__label--goal">Goal</div><div class="journey-card__value">Adopt better habits over time</div></div>
+        <div><div class="journey-card__label journey-card__label--friction">Friction</div><div class="journey-card__value">No feedback loop for users</div></div>
+        <div><div class="journey-card__label journey-card__label--opportunity">Opportunity</div><div class="journey-card__value">Task-based guidance and in-app tips</div></div>
+      </div>
+    </div>
+
+    <!-- Artifact 8 -->
+    <div class="artifact-label">Artifact 8</div>
+    <h3 class="artifact-title" style="margin-bottom:32px;">Information architecture</h3>
+
+    <div class="card ia-card">
+      <div class="ia-root-wrap"><div class="ia-root">Stakeholder record</div></div>
+      <svg class="ia-connector" width="100%" height="40">
+        <line x1="50%" y1="0" x2="50%" y2="20" stroke="#E7E3DC" stroke-width="1.5"></line>
+        <line x1="2%" y1="20" x2="98%" y2="20" stroke="#E7E3DC" stroke-width="1.5"></line>
+      </svg>
+      <div class="ia-children">
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Organization</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Primary contact</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Additional contacts</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Service activities</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Opportunities</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Projects</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Follow-ups</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Notes</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Attachments</div></div>
+        <div class="ia-child"><svg class="ia-child__stub" width="2" height="14"><line x1="1" y1="0" x2="1" y2="14" stroke="#E7E3DC" stroke-width="1.5"></line></svg><div class="ia-child__box">Reporting tags</div></div>
+      </div>
+    </div>
+
+    <!-- Artifact 9 -->
+    <div class="artifact-label">Artifact 9</div>
+    <h3 class="artifact-title">UI design concepts</h3>
+
+    <div class="grid-2 ui-concepts-grid">
+
+      <!-- Screen 1: Role-based dashboard -->
+      <div class="card concept-card">
+        <div class="concept-card__head">
+          <span class="concept-card__title">My dashboard</span>
+          <span class="concept-card__badge">Relationship officer</span>
+        </div>
+        <div class="concept-card__body">
+          <div>
+            <div class="concept-block__label concept-block__label--muted">Assigned records</div>
+            <div class="concept-skels">
+              <div class="skel" style="width:90%;"></div>
+              <div class="skel" style="width:75%;"></div>
+              <div class="skel" style="width:82%;"></div>
+            </div>
+          </div>
+          <div>
+            <div class="concept-block__label concept-block__label--alert">Needs attention</div>
+            <div class="concept-skels">
+              <div class="concept-skel-row"><span class="dot dot--clay"></span><div class="skel" style="width:80%; background:var(--clay-tint);"></div></div>
+              <div class="concept-skel-row"><span class="dot dot--clay"></span><div class="skel" style="width:65%; background:var(--clay-tint);"></div></div>
+            </div>
+          </div>
+          <div>
+            <div class="concept-block__label concept-block__label--muted">Possible duplicates</div>
+            <div class="concept-skels">
+              <div class="skel" style="width:70%;"></div>
+              <div class="skel" style="width:60%;"></div>
+            </div>
+          </div>
+          <div>
+            <div class="concept-block__label concept-block__label--muted">Recent interactions</div>
+            <div class="concept-skels">
+              <div class="skel" style="width:85%;"></div>
+              <div class="skel" style="width:55%;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="concept-card__actions">
+          <span class="btn-primary">New record</span>
+          <span class="btn-secondary">Review duplicates</span>
+        </div>
+      </div>
+
+      <!-- Screen 2: Record quality panel -->
+      <div class="card concept-card">
+        <div class="quality-panel__head">
+          <div class="quality-panel__title">Stakeholder record — quality</div>
+          <div class="quality-panel__sub">Org placeholder &middot; Contact placeholder</div>
+        </div>
+        <div class="quality-panel__body">
+          <div class="concept-block__label concept-block__label--muted">Completeness</div>
+          <div class="completeness-bar"><div class="completeness-bar__fill" style="width:70%;"></div></div>
+          <div class="quality-fields">
+            <div>
+              <div class="concept-block__label concept-block__label--muted">Owner</div>
+              <div class="quality-field__value">Record owner name</div>
+            </div>
+            <div>
+              <div class="concept-block__label concept-block__label--muted">Last updated</div>
+              <div class="quality-field__value">14 days ago</div>
+            </div>
+          </div>
+          <div class="duplicate-alert">Duplicate alert — 2 similar records found</div>
+          <div class="concept-block__label concept-block__label--muted">Missing fields</div>
+          <div class="field-chips">
+            <span class="field-chip">Region</span>
+            <span class="field-chip">Primary contact</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screen 3: Stakeholder history view -->
+      <div class="card concept-card">
+        <div class="history-tabs">
+          <span class="history-tab history-tab--active">History</span>
+          <span class="history-tab">Overview</span>
+          <span class="history-tab">Reporting</span>
+        </div>
+        <div class="history-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div><div class="timeline-item__date">Mar 2026</div><div class="timeline-item__bar" style="width:150px;"></div></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div><div class="timeline-item__date">Jan 2026</div><div class="timeline-item__bar" style="width:120px;"></div></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div><div class="timeline-item__date">Nov 2025</div><div class="timeline-item__bar" style="width:140px;"></div></div>
+            </div>
+          </div>
+          <div>
+            <div class="related-records">
+              <div class="concept-block__label concept-block__label--muted">Related records</div>
+              <div class="skel" style="width:90%;"></div>
+              <div class="skel" style="width:70%;"></div>
+            </div>
+            <div class="followup" style="margin-top:14px;">
+              <div class="followup__label">Next follow-up</div>
+              <div class="followup__value">Scheduled — 5 days</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screen 4: Reporting-aware form fields -->
+      <div class="card concept-card">
+        <div class="concept-card__head" style="justify-content:flex-start;">
+          <span class="concept-card__title">Edit stakeholder — reporting impact</span>
+        </div>
+        <div class="form-fields-list">
+          <div class="form-field-row">
+            <div class="form-field-row__main"><div class="form-field-row__label">Organization type</div><div class="form-field-row__bar"></div></div>
+            <div class="arrow" style="padding:0; font-size:14px;">&rarr;</div>
+            <span class="form-field-row__maps">Sector report</span>
+          </div>
+          <div class="form-field-row">
+            <div class="form-field-row__main"><div class="form-field-row__label">Region</div><div class="form-field-row__bar"></div></div>
+            <div class="arrow" style="padding:0; font-size:14px;">&rarr;</div>
+            <span class="form-field-row__maps">Regional dashboard</span>
+          </div>
+          <div class="form-field-row">
+            <div class="form-field-row__main"><div class="form-field-row__label">Engagement stage</div><div class="form-field-row__bar"></div></div>
+            <div class="arrow" style="padding:0; font-size:14px;">&rarr;</div>
+            <span class="form-field-row__maps">Pipeline report</span>
+          </div>
+          <div class="form-field-row">
+            <div class="form-field-row__main"><div class="form-field-row__label">Primary contact role</div><div class="form-field-row__bar"></div></div>
+            <div class="arrow" style="padding:0; font-size:14px;">&rarr;</div>
+            <span class="form-field-row__maps">Outreach report</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Deliver -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:96px;">
+    <div class="eyebrow">Deliver</div>
+    <p class="body-copy" style="margin-bottom:56px; max-width:720px;">
+      For this project, delivery was not only about implementation — it also involved validation, documentation, communication, and adoption support. I supported UAT and used findings to understand whether the CRM supported meaningful user workflows, and helped create guidance that made the system easier for users to adopt.
+    </p>
+
+    <!-- Artifact 10 -->
+    <div class="artifact-label">Artifact 10</div>
+    <h3 class="artifact-title">Workflow validation matrix</h3>
+
+    <div class="card table-card validation-table" style="margin-bottom:64px;">
+      <div class="table-head">
+        <div>Scenario</div>
+        <div>What was validated</div>
+        <div>UX risk identified</div>
+      </div>
+      <div class="table-row">
+        <div class="validation-scenario">Creating a new stakeholder</div>
+        <div>Duplicate hints appear before save</div>
+        <div>Users may dismiss hints without reading them</div>
+      </div>
+      <div class="table-row">
+        <div class="validation-scenario">Editing a shared record</div>
+        <div>Ownership and last-updated are visible</div>
+        <div>Ownership can still be reassigned without notice</div>
+      </div>
+      <div class="table-row">
+        <div class="validation-scenario">Reviewing a report</div>
+        <div>Completeness signals show alongside data</div>
+        <div>Users may not know how to improve low scores</div>
+      </div>
+      <div class="table-row">
+        <div class="validation-scenario">Searching stakeholder history</div>
+        <div>Consolidated history loads correctly</div>
+        <div>Older records may lack complete history</div>
+      </div>
+      <div class="table-row">
+        <div class="validation-scenario">Onboarding a new user</div>
+        <div>Task guidance appears at the right moment</div>
+        <div>Guidance may be missed if dismissed too early</div>
+      </div>
+    </div>
+
+    <!-- Supporting artifact -->
+    <div class="artifact-label">Supporting artifact</div>
+    <h3 class="artifact-title">Task-based user guide sample</h3>
+
+    <div class="card guide-card">
+      <div class="guide-card__eyebrow">Quick guide</div>
+      <h4 class="guide-card__title">How to create or update a stakeholder record</h4>
+      <div class="guide-steps">
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Search for the stakeholder before creating a new record</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Review any duplicate suggestions that appear</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Fill in all fields marked as reporting-relevant</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Assign an owner if the record will be shared</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Link related contacts and organizations</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Add a note summarizing the current relationship</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Set a follow-up if further action is needed</span></div>
+        <div class="guide-step"><span class="dot dot--clay"></span><span class="guide-step__text">Confirm the completeness indicator before saving</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Outcome -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:96px;">
+    <div class="eyebrow">Outcome</div>
+    <p class="body-copy" style="margin-bottom:40px; max-width:760px;">
+      By narrowing the case study to stakeholder information trust, I translated broad CRM implementation gaps into practical design opportunities — connecting data entry to reporting confidence, and giving users clearer signals to trust every day.
+    </p>
+
+    <div class="grid-3">
+      <div class="card outcome-card">
+        <h4 class="outcome-card__title">Clearer data entry experience</h4>
+        <p class="outcome-card__detail">Concept designs gave users real-time signals to avoid duplicates and understand record quality.</p>
+      </div>
+      <div class="card outcome-card">
+        <h4 class="outcome-card__title">Stronger reporting trust</h4>
+        <p class="outcome-card__detail">Connecting data entry to reporting impact helped managers see why data quality mattered.</p>
+      </div>
+      <div class="card outcome-card">
+        <h4 class="outcome-card__title">Better-supported adoption</h4>
+        <p class="outcome-card__detail">Task-based guidance gave users a clear, low-friction way to learn correct habits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Reflection -->
+<section class="section">
+  <div class="wrap" style="padding-top:80px; padding-bottom:120px;">
+    <div class="eyebrow">Reflection</div>
+    <p class="body-copy" style="margin-bottom:40px; max-width:680px;">
+      This project strengthened how I think about UX in enterprise and government environments. In enterprise systems, the user experience is not only the screen — it is also the workflow, data quality, business rules, reports, training materials, support models, and the confidence users feel moving through the system. My business analysis background helped me understand the operational complexity behind the CRM. My UX background helped me ask a more human question.
+    </p>
+
+    <div class="reflection-quote">
+      <p>What does the user need to feel confident using this system?</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="wrap" style="padding:0;">
+    <h2 class="footer__title">Let's create something <em>great</em> together.</h2>
+    <div class="footer__row">
+      <a class="footer__back" href="#">&larr; Back to home</a>
+      <div class="footer__links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Dribbble</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
